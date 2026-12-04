@@ -1,0 +1,138 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 3186 >>
+stream
+BT
+/F1 10 Tf
+48 760 Td
+14 TL
+/F2 15 Tf
+(NIMMANAGOTI SIDDHARTHA) Tj
+/F1 9.5 Tf
+T*
+(Electronics & Communication Engineering | RTL Design | Embedded Systems | FPGA | DSP) Tj
+T*
+(24071a04h4@vnrvjiet.in | +91-7989267955 | Hyderabad, India) Tj
+T*
+(GitHub: https://github.com/Siddhartha23-stack) Tj
+T*
+(LinkedIn: https://www.linkedin.com/in/nimmanagoti-siddhartha-588b9333b/) Tj
+T*
+() Tj
+T*
+/F2 10.5 Tf
+(EDUCATION) Tj
+/F1 9.5 Tf
+T*
+(B.Tech - Electronics and Communication Engineering \(2024 - 2028\)) Tj
+T*
+(VNR Vignana Jyothi Institute of Engineering and Technology, Hyderabad | CGPA: 8.50 / 10.0) Tj
+T*
+() Tj
+T*
+/F2 10.5 Tf
+(PROFESSIONAL SUMMARY) Tj
+/F1 9.5 Tf
+T*
+(B.Tech 2nd-year ECE student at VNR VJIET with hands-on experience in RTL design,) Tj
+T*
+(FPGA implementation \(simulation-level\), hardware verification, and embedded C programming.) Tj
+T*
+(Designed and verified Verilog HDL modules using testbench simulation; built adaptive) Tj
+T*
+(communication systems in Simulink; developed FPGA-inspired parallel architectures for UAVs.) Tj
+T*
+() Tj
+T*
+/F2 10.5 Tf
+(TECHNICAL SKILLS) Tj
+/F1 9.5 Tf
+T*
+(Languages: C, Embedded C Programming, Python \(basic\), Verilog HDL) Tj
+T*
+(HDL / FPGA: RTL Design, FPGA Implementation \(simulation-level\), Hardware Verification, VLSI \(intro\)) Tj
+T*
+(EDA / Tools: ModelSim, Vivado \(intro\), Altium Designer, EasyEDA, Simulink, MATLAB) Tj
+T*
+(Hardware: PCB Layout & Design, Hardware Debugging, Ultrasonic Sensors, Op-Amps, 555 Timer, Arduino) Tj
+T*
+(Protocols: UART \(simulation-level\), SPI \(conceptual\), MAVLink \(intro\)) Tj
+T*
+() Tj
+T*
+/F2 10.5 Tf
+(KEY PROJECTS) Tj
+/F1 9.5 Tf
+T*
+(1. FPGA-Based Multi-Agent Trajectory Conflict Detection System \(VNR VJIET, 2025-26\)) Tj
+T*
+(   - Parallel RTL design in Verilog + Python/Pygame via UART-inspired telemetry packets.) Tj
+T*
+(   - ~40% latency reduction vs sequential CPU O\(n^2\) at 3-agent scale; O\(1\) swarm latency.) Tj
+T*
+(2. Adaptive Intelligent Communication System with Real-Time BER Monitoring \(Simulink, 2025-26\)) Tj
+T*
+(   - 8-block adaptive modulation selector \(BPSK, DBPSK, 2-PAM, 4-FSK\) over AWGN \(2-10 dB\).) Tj
+T*
+(3. Analog Frequency Based Security System \(Analog Circuits Lab, 2025-26\)) Tj
+T*
+(   - Microcontroller-free 5-stage 1 kHz audio-keyed lock: Mic -> Op-Amp -> BPF -> Comparator -> 555.) Tj
+T*
+(4. Real-Time Gradient & Edge Detection using Sobel Operator \(MATLAB\)) Tj
+T*
+(   - 2D Sobel convolution on static images & live webcam feed at full frame rate.) Tj
+T*
+(5. Medical Adherence Detection System - Drug Interaction Checker \(Verilog HDL\)) Tj
+T*
+(   - Combinational RTL safety logic verified via testbench waveforms & RTL schematic.) Tj
+T*
+(6. Distance Measuring System using Ultrasonic Sensor \(Arduino Uno / HC-SR04 / Embedded C\)) Tj
+T*
+() Tj
+T*
+/F2 10.5 Tf
+(CERTIFICATIONS) Tj
+/F1 9.5 Tf
+T*
+(- Free Embedded Systems Course - Simplilearn SkillUp \(Sept 2025, Completed\)) Tj
+T*
+(- VLSI Design Course - Simplilearn SkillUp \(2025, Completed\)) Tj
+T*
+(- VLSI for Beginners - NIELIT Calicut \(2025, Participated\)) Tj
+T*
+(- Arduino Workshop - IE\(I\) \(2025, Participated\)) Tj
+T*
+(- PCB Design - Altium Designer - Pantech.ai / Altium \(Ongoing\)) Tj
+T*
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000003488 00000 n 
+0000003558 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+3633
+%%EOF
