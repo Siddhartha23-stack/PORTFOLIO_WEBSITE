@@ -1,3 +1,4 @@
+
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import type { FC } from 'react';
 import { ContactOverlay } from './components/ContactOverlay';
@@ -111,6 +112,15 @@ const App: FC = () => {
     });
   }, [useCorridor, reducedMotion, scrollToSection]);
 
+  // Return to the landing page and close any open project card.
+  const handleGoHome = useCallback((): void => {
+    setOpenCardId(null);
+    window.scrollTo({
+      top: 0,
+      behavior: reducedMotion ? 'auto' : 'smooth',
+    });
+  }, [reducedMotion]);
+
   useEffect(() => {
     const onKeyDown = (event: KeyboardEvent): void => {
       if (event.key === 'Escape') {
@@ -197,6 +207,15 @@ const App: FC = () => {
 
       <DetailPanel card={openCard} onClose={() => setOpenCardId(null)} />
       <div className="portal" ref={portalRef} aria-hidden="true" />
+
+      <button
+        className="app-home-button"
+        type="button"
+        onClick={handleGoHome}
+        aria-label="Go to home"
+      >
+        ↑ Go to Home
+      </button>
     </div>
   );
 };

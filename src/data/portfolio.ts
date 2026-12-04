@@ -298,7 +298,7 @@ export const TIMELINE: TimelineEntry[] = [
 ];
 
 export const CONTACT = {
-  email: '24071a04h4@vnrvjiet.in',
+  email: 'nimmanagotisiddhartha@gmail.com',
   github: 'https://github.com/Siddhartha23-stack',
   linkedin: 'https://www.linkedin.com/in/nimmanagoti-siddhartha-588b9333b/',
   resume: '/assets/resume.pdf',
