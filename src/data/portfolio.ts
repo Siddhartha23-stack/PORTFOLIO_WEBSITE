@@ -356,7 +356,7 @@ export const CONTACT = {
   email: 'nimmanagotisiddhartha@gmail.com',
   github: 'https://github.com/Siddhartha23-stack',
   linkedin: 'https://www.linkedin.com/in/nimmanagoti-siddhartha-588b9333b/',
-  resume: '/assets/resume.pdf',
+  resume: '/assets/resume_latest.pdf',
   closing:
     'If you are working on VLSI, FPGA, embedded systems or signal-processing projects, I would be glad to talk.',
 } as const;
